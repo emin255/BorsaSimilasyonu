@@ -17,11 +17,9 @@ import javafx.stage.Stage;
 import java.util.List;
 
 public class BorsaApp extends Application {
-
+    // MNBVCXSDRTYUI
     private portfoy benimPortfoy;
     private Stage anaPencere; // Pencereyi her yerden erişebilmek için buraya koyduk
-    //
-    // Deneme
     @Override
     public void start(Stage pencere) {
         this.anaPencere = pencere;
