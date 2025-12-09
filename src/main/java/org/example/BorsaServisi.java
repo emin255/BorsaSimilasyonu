@@ -16,7 +16,7 @@ public class BorsaServisi {
         HttpRequest request = HttpRequest.newBuilder().uri(URI.create(url)).GET().build();
         try{
             HttpResponse<String> cevap = istemci.send(request, HttpResponse.BodyHandlers.ofString());
-
+            System.out.println("🔍 API'den Gelen Ham Cevap: " + cevap.body());
             ObjectMapper mapper = new ObjectMapper();
             JsonNode root = mapper.readTree(cevap.body());
 

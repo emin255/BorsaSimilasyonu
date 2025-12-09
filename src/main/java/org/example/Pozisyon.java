@@ -41,7 +41,7 @@ public class Pozisyon {
         this.adet = adet;
     }
 
-    public double getMaliyet() {
+    public double getortlamaMaliyet() {
         return ortalamaMaliyet;
     }
 
